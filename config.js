@@ -8,7 +8,7 @@ window.CONFIG = {
   // Fecha límite para confirmar (déjala vacía para no mostrarla)
   confirmarAntesDe: '',
 
-  musica: 'musica/cancion.mp3'
+  musica: 'musica/cancion.mp3?v=2'
 };
 
 // Datos que usa panel.html. scriptUrl: la URL /exec del Apps Script de ESTA invitación
