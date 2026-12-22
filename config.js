@@ -17,5 +17,5 @@ window.INVITACION = {
   nombre: 'Isabella Pareja Avilés',
   fechaTexto: 'Sábado 30 de enero de 2027',
   hora: '7:30 p. m. · Hotel Ciudad David',
-  scriptUrl: ''
+  scriptUrl: 'https://script.google.com/macros/s/AKfycbwE8p2JTgI1gEPInYM8eL3FqDYn3_n7cN3kxnrKBVevNFvpLzt_U28oyOH3nAZNCJ3u/exec'
 };
