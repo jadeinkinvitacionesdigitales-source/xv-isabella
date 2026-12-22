@@ -1,0 +1,141 @@
+:root{--vino:#2a060c;--vino-texto:#4a0a14;--oro:#e2bd72;--oro-claro:#f8e6b4;--crema:#fbf0da;
+  --f-titulo:"Cinzel",Georgia,serif;--f-script:"Great Vibes",cursive;--f-texto:"Cormorant Garamond",Georgia,serif}
+*{box-sizing:border-box;margin:0;padding:0}
+[hidden]{display:none!important}
+body{background:var(--vino);color:var(--crema);font-family:var(--f-texto);font-weight:600}
+body.bloqueado{overflow:hidden;height:100svh}
+main{max-width:480px;margin:0 auto;overflow:hidden;background:var(--vino);container-type:inline-size;box-shadow:0 0 60px #000a}
+img{display:block;max-width:100%}
+
+/* Cada lámina usa su imagen completa: la proporción de la sección es la de la imagen */
+.lamina{position:relative;isolation:isolate;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.lamina::before{content:"";position:absolute;inset:0;z-index:-1;background:center/100% 100% no-repeat;
+  -webkit-mask-image:linear-gradient(transparent,#000 3%,#000 97%,transparent);mask-image:linear-gradient(transparent,#000 3%,#000 97%,transparent)}
+main>section+section{margin-top:-14cqw}
+.lamina::before,.foto img{-webkit-mask-image:linear-gradient(transparent,#000 14cqw)!important;mask-image:linear-gradient(transparent,#000 14cqw)!important}
+.centro{display:flex;flex-direction:column;align-items:center;gap:3cqw;width:100%}
+
+h1{font-family:var(--f-script);font-weight:400;font-size:21cqw;line-height:1.05;color:var(--oro-claro);text-shadow:0 2px 14px #000b}
+h2{font-family:var(--f-titulo);font-weight:600;font-size:5.6cqw;letter-spacing:.14em;text-transform:uppercase;color:var(--oro);line-height:1.35;text-shadow:0 2px 10px #000a}
+.script{font-family:var(--f-script);font-weight:400;font-size:11cqw;line-height:1.15;color:var(--oro-claro);text-shadow:0 2px 12px #000a}
+.texto{font-size:5.2cqw;line-height:1.45;max-width:84%;text-shadow:0 1px 8px #000c}
+.etiqueta{font-family:var(--f-titulo);font-weight:600;font-size:3.5cqw;letter-spacing:.24em;text-transform:uppercase;color:var(--oro);max-width:80%}
+.separador{width:68%}
+
+/* Texto oscuro sobre pergamino */
+.tinta,.tinta h2,.tinta .script,.tinta .texto,.tinta .etiqueta{color:var(--vino-texto);text-shadow:0 0 8px #fff8e6}
+
+.portada{aspect-ratio:1080/1920;justify-content:flex-start;padding-top:52cqw}
+.portada::before{background-image:url(../img/fondos/arco.jpg)}
+.portada .centro{gap:1.6cqw}
+.mascara{width:46%;filter:drop-shadow(0 6px 14px #0009)}
+.sobretitulo{font-family:var(--f-titulo);font-size:5cqw;letter-spacing:.36em;text-transform:uppercase;color:var(--oro);margin-top:2cqw}
+.apellido{font-family:var(--f-titulo);font-size:5.4cqw;letter-spacing:.22em;text-transform:uppercase;color:var(--crema)}
+.tema{font-style:italic;font-size:6cqw;margin-top:3cqw}
+.fecha-corta{font-family:var(--f-titulo);font-size:4.6cqw;letter-spacing:.24em;color:var(--oro-claro)}
+
+.foto{position:relative}
+.foto img{width:100%;height:auto;-webkit-mask-image:linear-gradient(transparent,#000 5%,#000 95%,transparent);mask-image:linear-gradient(transparent,#000 5%,#000 95%,transparent)}
+
+.terciopelo{aspect-ratio:736/1308;padding:14cqw 6cqw}
+.terciopelo::before{background-image:url(../img/fondos/terciopelo.jpg)}
+.frase{font-style:italic;font-size:6.4cqw;line-height:1.4;max-width:80%;color:var(--oro-claro);text-shadow:0 2px 8px #000c}
+.terciopelo .texto{max-width:74%}
+.nombres{font-family:var(--f-script);font-weight:400;font-size:9cqw;line-height:1.15;color:var(--crema);text-shadow:0 2px 10px #000c}
+.nombres span{font-size:6cqw;color:var(--oro)}
+/* Secciones altas con formularios: la tela se repite entera */
+.terciopelo.libre{aspect-ratio:auto;padding:20cqw 6cqw 12cqw}
+.terciopelo.libre::before{background-image:url(../img/fondos/terciopelo-liso.jpg);background-size:100% auto;background-repeat:repeat-y}
+
+.telon{aspect-ratio:736/890;justify-content:flex-start;padding-top:37cqw}
+.telon::before{background-image:url(../img/fondos/telon.jpg)}
+.placa{display:inline-block;background:#2a060cd9;border:1px solid var(--oro);border-radius:999px;padding:2cqw 6cqw}
+.placa.chica{font-size:5cqw;color:var(--oro-claro)}
+.conteo{position:relative;width:98%}
+.conteo>img{width:100%}
+/* Los aros del marco son transparentes: disco crema detrás para leer los números */
+.conteo>img{position:relative;pointer-events:none}
+.conteo div{position:absolute;top:61%;width:16%;aspect-ratio:1;border-radius:50%;background:var(--crema);display:flex;flex-direction:column;align-items:center;justify-content:center;transform:translate(-50%,-50%);color:var(--vino-texto);line-height:1}
+.conteo b{display:block;font-family:var(--f-titulo);font-size:5.4cqw}
+.conteo small{font-size:2.5cqw;font-weight:700;text-transform:uppercase;letter-spacing:.06em}
+
+.pergamino{aspect-ratio:675/980;justify-content:flex-start;padding-top:22cqw}
+.pergamino::before{background-image:url(../img/fondos/pergamino.jpg)}
+.pergamino .centro{gap:.4cqw;background:radial-gradient(closest-side,#fff6e0e6 55%,#fff6e000)}
+.icono{width:10cqw;height:10cqw;object-fit:contain;margin-top:1.6cqw}
+.pergamino .etiqueta{font-size:3.2cqw;font-weight:700}
+.dato{font-family:var(--f-titulo);font-weight:700;font-size:5cqw;line-height:1.3;color:#5c0713}
+.dato span{font-family:var(--f-texto);font-size:5.2cqw}
+.sobre-pergamino{position:absolute;bottom:5cqw;left:50%;translate:-50% 0}
+
+/* Sección alta: lámpara arriba y velas abajo, unidas por el vino del fondo */
+.velas{padding:38cqw 6cqw 40cqw;background:#2b080e}
+.velas::before,.velas::after{content:"";position:absolute;left:0;right:0;height:110cqw;z-index:-1;background:url(../img/fondos/velas.jpg) top/100% auto no-repeat}
+.velas::before{inset:0 0 auto;-webkit-mask-image:linear-gradient(#000 65%,transparent);mask-image:linear-gradient(#000 65%,transparent)}
+.velas::after{inset:auto 0 0;background-position:bottom;-webkit-mask-image:linear-gradient(transparent,#000 35%);mask-image:linear-gradient(transparent,#000 35%)}
+.velas .mascara{width:54%;margin-top:3cqw}
+.grande{font-family:var(--f-titulo);font-weight:700;font-size:6.4cqw;color:var(--oro-claro);text-transform:uppercase;letter-spacing:.05em;text-shadow:0 2px 10px #000}
+.premio{width:86%;border:1.5px solid var(--oro);border-radius:14px;background:#2a060cd9;padding:4cqw;font-size:5cqw;line-height:1.4;box-shadow:0 0 28px #e2bd7255}
+.premio strong{color:var(--oro-claro);font-size:5.6cqw}
+.vestidos{display:grid;grid-template-columns:1fr 1fr;gap:3cqw;width:90%;align-items:end}
+.vestidos img{margin:0 auto;max-height:74cqw;width:auto}
+.colores{display:flex;gap:9cqw;justify-content:center}
+.colores span{display:flex;flex-direction:column;align-items:center;gap:2cqw;font-family:var(--f-titulo);font-size:3.6cqw;letter-spacing:.2em;text-transform:uppercase}
+.colores i{width:14cqw;height:14cqw;border-radius:50%;border:2px solid var(--oro-claro);box-shadow:0 4px 14px #0008}
+.nota{font-style:italic;font-size:4.6cqw}
+
+.bodegon{aspect-ratio:736/1104;justify-content:flex-start;padding-top:12cqw}
+.bodegon::before{background-image:url(../img/fondos/bodegon.jpg)}
+.bodegon .centro{gap:2cqw;padding:0 8cqw}
+.bodegon .texto{font-size:4.8cqw;font-weight:700}
+.bodegon .script{font-size:10.5cqw}
+
+.sobre{width:66%}
+.formulario{display:grid;gap:14px;width:100%;max-width:400px;text-align:left;padding:22px 18px;background:#fbf0daf2;color:var(--vino-texto);border:1px solid var(--oro);border-radius:18px;box-shadow:0 18px 40px #0007;margin-bottom:3cqw}
+.formulario label>span{display:block}
+.formulario label:not(.opciones label)>span{font-family:var(--f-titulo);font-size:12px;letter-spacing:.18em;text-transform:uppercase;margin-bottom:5px}
+.formulario input:not([type=radio]),.formulario select,.formulario textarea{width:100%;font-family:var(--f-texto);font-weight:600;font-size:18px;color:var(--vino-texto);background:#fff;border:1px solid #c79d55;border-radius:10px;padding:10px 12px}
+.formulario textarea{min-height:96px;resize:vertical}
+.formulario :focus-visible{outline:2px solid #8c1027;outline-offset:2px}
+.opciones{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.opciones label{position:relative;font-size:18px;text-align:center}
+.opciones input{position:absolute;opacity:0}
+.opciones span{display:block;padding:10px 4px;border:1px solid #c79d55;border-radius:10px;background:#fff;cursor:pointer}
+.opciones input:checked+span{background:#7a0c20;color:var(--oro-claro)}
+.opciones input:focus-visible+span{outline:2px solid #8c1027;outline-offset:2px}
+.aviso{text-align:center;font-size:17px}
+.aviso:empty{display:none}
+.pase{text-align:center;font-size:19px;border:1px dashed #7a0c20;border-radius:10px;padding:10px}
+
+.boton{display:inline-flex;align-items:center;justify-content:center;gap:8px;justify-self:center;font-family:var(--f-titulo);font-weight:600;font-size:13px;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;white-space:nowrap;color:var(--oro-claro);background:#7a0c20;border:1px solid var(--oro);border-radius:999px;padding:13px 24px;box-shadow:0 0 24px #e2bd7255;cursor:pointer}
+.boton img{width:30px;height:30px;margin:-6px 0;object-fit:contain}
+
+.cierre{justify-content:center;padding-top:6cqw}
+.cierre .texto{max-width:72%}
+.firma{font-size:17cqw}
+.cierre .mascara{width:42%}
+.icono-sobre{width:16cqw;fill:#7a0c20;stroke:#e2bd72;stroke-width:2.5;stroke-linejoin:round}
+
+#intro{position:fixed;inset:0;z-index:50;background:#000;transition:opacity 1.2s ease}
+#intro.fuera{opacity:0;pointer-events:none}
+#intro video{width:100%;height:100%;object-fit:cover;display:block}
+.intro-toque{position:absolute;inset:0;width:100%;border:0;background:none;cursor:pointer;display:flex;align-items:flex-end;justify-content:center;padding:0 16px max(12svh,48px)}
+.pastilla,.saltar{font-family:var(--f-titulo);color:var(--crema);border:1px solid #fbf0da88;background:#2a060c99;border-radius:999px}
+.pastilla{font-size:15px;letter-spacing:.08em;padding:13px 24px;animation:latido 2.4s ease-in-out infinite}
+.saltar{position:absolute;top:16px;right:16px;font-size:12px;letter-spacing:.25em;padding:9px 18px;cursor:pointer}
+
+.musica{position:fixed;right:14px;bottom:14px;z-index:40;width:56px;height:56px;border-radius:50%;border:1px solid var(--oro);background:#fbf0dad0;display:grid;place-items:center;opacity:0;pointer-events:none;cursor:pointer}
+.musica.visible{opacity:.75;pointer-events:auto}
+.musica.sonando{opacity:1}
+.musica img{width:44px;height:44px;object-fit:contain;animation:gira 6s linear infinite paused}
+.musica.sonando img{animation-play-state:running}
+
+.revela{opacity:0;translate:0 26px;transition:opacity 1s,translate 1s}
+.revela.visto{opacity:1;translate:0 0}
+.flota{animation:flota 6s ease-in-out infinite}
+@keyframes flota{50%{transform:translateY(-6px)}}
+@keyframes latido{50%{transform:scale(1.04)}}
+@keyframes gira{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.revela{opacity:1;translate:0}}
+
+.petalos{position:fixed;inset:0;width:100%;height:100%;z-index:30;pointer-events:none}
